@@ -9,7 +9,7 @@
 **Decisions**
 =========
 * Python Programming Language is selected for the project.
-* Django is selected as a FrameWork.
+* HTML, CSS, Bootstrap selected as a FrameWork.
 
 **Actions**
 =======

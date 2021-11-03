@@ -21,7 +21,7 @@
 
 **Confirmation**
 
-* User has to give first name last name username email password to log in to the account
+* User has to give username, email & password to log in to the account
 
 * User will be logged in and redirected to home page after logging the account.
 * User will be asked if he wants his login info to be remembered and if yes, he will not require to give login information from the next time. And if no, he will need to provide login information each time of login.
